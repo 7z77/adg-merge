@@ -1,6 +1,6 @@
 ! Title: ADG GFW Direct Group Blocklist
 ! Description: GFW block rules restricted to AdGuard Home client group '直连'
-! Updated: 2026-12-04 11:58:55 CST
+! Updated: 2026-12-05 19:37:02 CST
 ! --------------------------------------------------
 ||000webhost.com^$client='直连'
 ||0rz.tw^$client='直连'
@@ -3089,6 +3089,7 @@
 ||pximg.net^$client='直连'
 ||python.com.tw^$client='直连'
 ||qbittorrent.org^$client='直连'
+||qgcmz.com^$client='直连'
 ||qgirl.com.tw^$client='直连'
 ||qi-gong.me^$client='直连'
 ||qianbai.tw^$client='直连'
@@ -4096,6 +4097,7 @@
 ||w-pool.com^$client='直连'
 ||w3s.link^$client='直连'
 ||waffle1999.com^$client='直连'
+||waifulabs.com^$client='直连'
 ||wainao.me^$client='直连'
 ||walletconnect.com^$client='直连'
 ||walletconnect.org^$client='直连'
@@ -4332,6 +4334,7 @@
 ||xn--noss43i.com^$client='直连'
 ||xn--oiq.cc^$client='直连'
 ||xn--p8j9a0d9c9a.xn--q9jyb4c^$client='直连'
+||xn--tiq30f9x7a5ym3tz.com^$client='直连'
 ||xn--u2u927b.com^$client='直连'
 ||xn--vuqv2cf7wzyig79c.com^$client='直连'
 ||xnpool.com^$client='直连'
