@@ -1,7 +1,7 @@
 !
 ! Title: Merged ADG Rules (CN Optimized)
 ! Description: AdRules + AWAvenue(含PCDN) + HaGeZi Light(隐私) + DoH + Referral Allowlist
-! Last modified: 2026-12-10T15:18:33.398Z
+! Last modified: 2026-12-10T17:50:08.035Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -7694,7 +7694,6 @@
 ||acqvzaqhsdmap.online^
 ||acqxgk1an3.com^
 ||acr-*-prd.samsungcloud.tv^
-||acr.unruly.co^
 ||acrcfafzktrda.website^
 ||acrdfrcfapzvn.site^
 ||acrebackcharacter.com^
@@ -232287,7 +232286,6 @@
 ||stat-api.gismeteo.net^
 ||analytics.gist.science^
 ||segment-cdn.gitbook.com^
-||aomicwallet.github.io^
 ||analytics.githubnext.com^
 ||otel.gitkraken.com^
 ||analytics.gitlab.com^
@@ -234088,6 +234086,7 @@
 ||htm7.hepsiburada.com^
 ||htm8.hepsiburada.com^
 ||htm9.hepsiburada.com^
+||leo-common.hepsiburada.com^
 ||sgtm.hepsiburada.com^
 ||metric-collector.hepsipay.com^
 ||matomo.herbicepscam.com^
@@ -247208,6 +247207,8 @@
 ||metrics.victoriassecret.com^
 ||analytics.victortoriz.cc^
 ||monetization-ad-tracking.prod-eu-c.az.vidaahub.com^
+||monetization-mntz.prod-eu-c.az.vidaahub.com^
+||monetization-pay.prod-eu-c.az.vidaahub.com^
 ||monetization-tenant-ads.prod-eu-c.az.vidaahub.com^
 ||abtest-tv.vidaahub.com^
 ||exc-jrnl.vidaahub.com^
@@ -247246,6 +247247,7 @@
 ||rpt-mntz.vidaahub.com^
 ||rpt-mntz-azure.vidaahub.com^
 ||rsc-ads.vidaahub.com^
+||rsc-mntz.vidaahub.com^
 ||sttc-az-recommend-ui.vidaahub.com^
 ||ter-jrnl.vidaahub.com^
 ||ter-jrnl-af.vidaahub.com^
@@ -247953,7 +247955,6 @@
 ||clichkizhv.web.app^
 ||connexgri.web.app^
 ||connexion-document.web.app^
-||consantration-agire.web.app^
 ||consolation5.web.app^
 ||continousa.web.app^
 ||conuant.web.app^
@@ -248093,7 +248094,6 @@
 ||smanvox-linhe.web.app^
 ||socgmern.web.app^
 ||sognfr.web.app^
-||stepp9-54a62.web.app^
 ||swisspassportal.web.app^
 ||taiyoil.web.app^
 ||taxfile-myg0v-online.web.app^
@@ -248231,7 +248231,6 @@
 ||analytics.wedeho.tech^
 ||admin-uc.weebly.com^
 ||besanprof.weebly.com^
-||charterspectrummail.weebly.com^
 ||csgoskinnfree.weebly.com^
 ||flamvido11.weebly.com^
 ||iiinnet.weebly.com^
@@ -249687,7 +249686,6 @@
 ||123movie0.online^
 ||123movienet.com^
 ||123movies.training^
-||123movies-hub.com^
 ||123movies4free.com^
 ||123moviesandtv.com^
 ||123moviesbiz.com^
@@ -250201,6 +250199,7 @@
 ||4tmyj6zv8gbh84fkezlm2tty.cyou^
 ||4tpsolutions.com^
 ||4u9bk5t241elqih2k7.cyou^
+||4ugw49cyw2jmix.cfd^
 ||4ur.click^
 ||4vgblq.ru^
 ||4wy4l1.ru^
@@ -250456,6 +250455,7 @@
 ||99x.com^
 ||9a8f641701.com^
 ||9d992bc3669c19219bd556efc6b9569b2d09ff60.com^
+||9e09x6pgkh.com^
 ||9flash.com^
 ||9gp.cc^
 ||9hito.com^
@@ -250496,6 +250496,7 @@
 ||a433.com^
 ||a4g.com^
 ||a79ab95c1589a13f8a4cab612bc71f9f7.com^
+||a7i02p23sj.xyz^
 ||a8ww.net^
 ||a9684972c2.com^
 ||a9td5xslu.com^
@@ -250880,6 +250881,7 @@
 ||adgarjamrf.in^
 ||adgatemedia.com^
 ||adgaterewards.com^
+||adgentek.ai^
 ||adgitize.com^
 ||adgocoo.com^
 ||adgreed.com^
@@ -252206,6 +252208,7 @@
 ||apcoi.com^
 ||apelt-shops.de^
 ||apexgames.org^
+||apexserial.xyz^
 ||apfelzwerg.com^
 ||aphacicfable.com^
 ||apharmacie.com^
@@ -254168,7 +254171,6 @@
 ||ceciyaafoundation.org^
 ||cedarlake.org^
 ||cedato.com^
-||cedis-online.de^
 ||cegid-public.fr^
 ||ceipalandalus.org^
 ||ceisystems.it^
@@ -254959,6 +254961,7 @@
 ||corporatemg.com^
 ||corporatesolutionsny.com^
 ||corpustushing.com^
+||corraleducatedrecant.com^
 ||corsa-cologne.de^
 ||corsettidesign.com^
 ||corteiz.co^
@@ -258066,6 +258069,7 @@
 ||glenoglelodge.com^
 ||glimsleaning.com^
 ||glintarkoses.qpon^
+||glintboard.help^
 ||glitch.me^
 ||glitnoraffiliates.com^
 ||glitter-2025.com^
@@ -259264,6 +259268,7 @@
 ||ijinshan.com^
 ||ijoear.com^
 ||ijssalonlekker.nl^
+||ik21tzubppt1q15gcnhyw.cfd^
 ||ikarisfs.in^
 ||ikeanangelsaidthe.com^
 ||ikhebkankerinmijnrechterteelbal.st^
@@ -263709,6 +263714,7 @@
 ||propan.ru^
 ||propertiq.io^
 ||propub.ru^
+||prosmotrov.net^
 ||prosoft-industry.eu^
 ||prospecteye.com^
 ||prosperman.us^
@@ -263833,7 +263839,6 @@
 ||pussyeatingclub.com^
 ||pustobrya.link^
 ||pustoty.net^
-||putana.cz^
 ||putrri.com^
 ||pvdpix.com^
 ||pvs4.xyz^
@@ -266851,6 +266856,7 @@
 ||unlockyourfile.org^
 ||unrainylaevo.shop^
 ||unrertivermalous.com^
+||unruly.co^
 ||unshutketipic.top^
 ||unspanrepunch.cyou^
 ||unspeakablepurebeings.com^
@@ -267196,6 +267202,7 @@
 ||vivefitcoffe.com^
 ||vivelaepoque.com^
 ||vivetool.com^
+||vivid-blue.pro^
 ||vividweb.work^
 ||vivistats.com^
 ||viyo.life^
@@ -268774,6 +268781,7 @@
 ||host94.rheingold.com.ua^
 ||dns.rkjha.com.np^
 ||cloud.securifi.com.my^
+||dns.sktr.com.tr^
 ||dns.snaketech.com.br^
 ||adg.spacework.com.mx^
 ||doh.viatech.com.tw^
@@ -269193,6 +269201,7 @@
 ||derekcastle.duckdns.org^
 ||dirrectumrx.duckdns.org^
 ||djen250.duckdns.org^
+||dns9999.duckdns.org^
 ||dorkanddoodle.duckdns.org^
 ||e5v4.duckdns.org^
 ||eccotestt.duckdns.org^
