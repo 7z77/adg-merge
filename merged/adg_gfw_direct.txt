@@ -1,6 +1,6 @@
 ! Title: ADG GFW Direct Group Blocklist
 ! Description: GFW block rules for AdGuard Home clients '直连' and 'S直连'
-! Updated: 2026-12-17 17:22:35 CST
+! Updated: 2026-12-18 17:15:23 CST
 ! --------------------------------------------------
 ||000webhost.com^$client=直连|S直连
 ||0rz.tw^$client=直连|S直连
@@ -2565,6 +2565,7 @@
 ||mobatek.net^$client=直连|S直连
 ||mobile01.com^$client=直连|S直连
 ||mobileways.de^$client=直连|S直连
+||mobilism.org^$client=直连|S直连
 ||moby.to^$client=直连|S直连
 ||mod.io^$client=直连|S直连
 ||modernchinastudies.org^$client=直连|S直连
