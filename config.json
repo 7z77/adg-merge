@@ -1,6 +1,6 @@
 {
   "name": "Merged ADG Rules (CN Optimized)",
-  "description": "AdRules + AWAvenue(含PCDN) + HaGeZi Light(隐私) + DoH",
+  "description": "AdRules DNS(含PCDN) + AWAvenue + HaGeZi Multi LIGHT + HaGeZi DoH",
   "sources": [
     {
       "name": "AWAvenue Ads Rule",
@@ -25,11 +25,11 @@
   ],
   "transformations": [
     "RemoveComments",
-    "RemoveModifiers",
     "Compress",
     "Validate",
     "Deduplicate",
     "RemoveEmptyLines",
-    "TrimLines"
+    "TrimLines",
+    "InsertFinalNewLine"
   ]
 }
