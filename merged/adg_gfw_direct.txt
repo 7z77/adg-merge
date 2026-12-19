@@ -1,6 +1,6 @@
 ! Title: ADG GFW Direct Group Blocklist
 ! Description: GFW block rules for AdGuard Home clients '直连' and 'S直连'
-! Updated: 2026-12-18 17:15:23 CST
+! Updated: 2026-12-19 16:57:01 CST
 ! --------------------------------------------------
 ||000webhost.com^$client=直连|S直连
 ||0rz.tw^$client=直连|S直连
@@ -1138,6 +1138,7 @@
 ||eevpn.com^$client=直连|S直连
 ||efksoft.com^$client=直连|S直连
 ||efukt.com^$client=直连|S直连
+||ehgt.org^$client=直连|S直连
 ||eic-av.com^$client=直连|S直连
 ||eireinikotaerukai.com^$client=直连|S直连
 ||eksisozluk.com^$client=直连|S直连
@@ -2150,6 +2151,7 @@
 ||itemfix.com^$client=直连|S直连
 ||itiger.com^$client=直连|S直连
 ||itigerup.com^$client=直连|S直连
+||itsacg.com^$client=直连|S直连
 ||itshidden.com^$client=直连|S直连
 ||itweet.net^$client=直连|S直连
 ||iuhrdf.org^$client=直连|S直连
@@ -2718,6 +2720,7 @@
 ||nfscofficial.com^$client=直连|S直连
 ||nftstorage.link^$client=直连|S直连
 ||nga.mil^$client=直连|S直连
+||nhentai.com^$client=直连|S直连
 ||nhentai.net^$client=直连|S直连
 ||nic.cz.cc^$client=直连|S直连
 ||nic.gov^$client=直连|S直连
