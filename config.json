@@ -1,6 +1,6 @@
 {
   "name": "Merged ADG Rules (CN Optimized)",
-  "description": "AdRules + AWAvenue(含PCDN) + HaGeZi Light(隐私) + DoH + Referral Allowlist",
+  "description": "AdRules + AWAvenue(含PCDN) + HaGeZi Light(隐私) + DoH",
   "sources": [
     {
       "name": "AWAvenue Ads Rule",
@@ -20,11 +20,6 @@
     {
       "name": "HaGeZi DoH Blocklist",
       "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/doh.txt",
-      "type": "adblock"
-    },
-    {
-      "name": "HaGeZi Referral Allowlist",
-      "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/whitelist-referral.txt",
       "type": "adblock"
     }
   ],
