@@ -1,6 +1,6 @@
 ! Title: ADG GFW Direct Group Blocklist
 ! Description: GFW block rules for AdGuard Home clients '直连' and 'S直连'
-! Updated: 2026-12-22 17:54:29 CST
+! Updated: 2026-12-23 17:39:53 CST
 ! --------------------------------------------------
 ||000webhost.com^$client=直连|S直连
 ||0rz.tw^$client=直连|S直连
