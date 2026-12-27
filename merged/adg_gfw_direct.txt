@@ -1,6 +1,6 @@
 ! Title: ADG GFW Direct Group Blocklist
 ! Description: GFW block rules for AdGuard Home clients '直连' and 'S直连'
-! Updated: 2026-12-25 17:58:20 CST
+! Updated: 2026-12-27 17:54:34 CST
 ! --------------------------------------------------
 ||000webhost.com^$client=直连|S直连
 ||0rz.tw^$client=直连|S直连
@@ -206,6 +206,7 @@
 ||annas-archive.gd^$client=直连|S直连
 ||annas-archive.gl^$client=直连|S直连
 ||annas-archive.pk^$client=直连|S直连
+||anntw.com^$client=直连|S直连
 ||anobii.com^$client=直连|S直连
 ||anonfiles.com^$client=直连|S直连
 ||anonymouse.org^$client=直连|S直连
@@ -289,6 +290,7 @@
 ||asiansexdiary.com^$client=直连|S直连
 ||asiaone.com^$client=直连|S直连
 ||asiasociety.org^$client=直连|S直连
+||asiatimes.com^$client=直连|S直连
 ||ask.com^$client=直连|S直连
 ||askstudent.com^$client=直连|S直连
 ||askynz.net^$client=直连|S直连
@@ -606,10 +608,12 @@
 ||bullogger.com^$client=直连|S直连
 ||bumingbai.net^$client=直连|S直连
 ||bunbunhk.com^$client=直连|S直连
+||bunshun.jp^$client=直连|S直连
 ||busayari.com^$client=直连|S直连
 ||business-humanrights.org^$client=直连|S直连
 ||business.page^$client=直连|S直连
 ||businessinsider.com^$client=直连|S直连
+||businessinsider.jp^$client=直连|S直连
 ||businesstoday.com.tw^$client=直连|S直连
 ||busu.org^$client=直连|S直连
 ||buygpt.pro^$client=直连|S直连
@@ -691,6 +695,7 @@
 ||cdn.softlayer.net^$client=直连|S直连
 ||cdn.statically.io^$client=直连|S直连
 ||cdninstagram.com^$client=直连|S直连
+||cdns.com.tw^$client=直连|S直连
 ||cdp1998.org^$client=直连|S直连
 ||cdp2006.org^$client=直连|S直连
 ||cdpeu.org^$client=直连|S直连
@@ -732,6 +737,8 @@
 ||chenshan20042005.wordpress.com^$client=直连|S直连
 ||cherrysave.com^$client=直连|S直连
 ||chhongbi.org^$client=直连|S直连
+||chiangraitimes.com^$client=直连|S直连
+||chibanippo.co.jp^$client=直连|S直连
 ||chii.in^$client=直连|S直连
 ||china-mmm.net^$client=直连|S直连
 ||china-review.com.ua^$client=直连|S直连
@@ -789,6 +796,7 @@
 ||chromeexperiments.com^$client=直连|S直连
 ||chromestatus.com^$client=直连|S直连
 ||cht.com.tw^$client=直连|S直连
+||chugoku-np.co.jp^$client=直连|S直连
 ||ci-en.jp^$client=直连|S直连
 ||cia.gov^$client=直连|S直连
 ||cici.com^$client=直连|S直连
@@ -844,6 +852,7 @@
 ||cnbbnews.wordpress.com^$client=直连|S直连
 ||cnbeta.com.tw^$client=直连|S直连
 ||cnd.org^$client=直连|S直连
+||cnews.com.tw^$client=直连|S直连
 ||cnnews.chosun.com^$client=直连|S直连
 ||cnpolitics.org^$client=直连|S直连
 ||cnyes.com^$client=直连|S直连
@@ -1009,6 +1018,7 @@
 ||devpn.com^$client=直连|S直连
 ||devv.ai^$client=直连|S直连
 ||dh.net^$client=直连|S直连
+||diamond.jp^$client=直连|S直连
 ||diaoyuislands.org^$client=直连|S直连
 ||digiland.tw^$client=直连|S直连
 ||digisfera.com^$client=直连|S直连
@@ -1524,9 +1534,11 @@
 ||gjczz.com^$client=直连|S直连
 ||glarity.app^$client=直连|S直连
 ||glass8.eu^$client=直连|S直连
+||gle^$client=直连|S直连
 ||global.bing.com^$client=直连|S直连
 ||global.ssl.fastly.net^$client=直连|S直连
 ||globaljihad.net^$client=直连|S直连
+||globalnewstv.com.tw^$client=直连|S直连
 ||globalrescue.net^$client=直连|S直连
 ||globalvoices.org^$client=直连|S直连
 ||globalvoicesonline.org^$client=直连|S直连
@@ -1565,6 +1577,8 @@
 ||goodreaders.com^$client=直连|S直连
 ||goodreads.com^$client=直连|S直连
 ||goofind.com^$client=直连|S直连
+||goog^$client=直连|S直连
+||google^$client=直连|S直连
 ||google.ac^$client=直连|S直连
 ||google.ad^$client=直连|S直连
 ||google.ae^$client=直连|S直连
@@ -1836,6 +1850,7 @@
 ||guangming.com.my^$client=直连|S直连
 ||guishan.org^$client=直连|S直连
 ||gumroad.com^$client=直连|S直连
+||gunosy.com^$client=直连|S直连
 ||gunsamerica.com^$client=直连|S直连
 ||gutteruncensored.com^$client=直连|S直连
 ||gvlib.com^$client=直连|S直连
@@ -1942,6 +1957,7 @@
 ||hmvdigital.com^$client=直连|S直连
 ||hnjhj.com^$client=直连|S直连
 ||hojemacau.com.mo^$client=直连|S直连
+||hokkaido-np.co.jp^$client=直连|S直连
 ||hola.com^$client=直连|S直连
 ||hola.org^$client=直连|S直连
 ||hole.thu.monster^$client=直连|S直连
@@ -2019,6 +2035,7 @@
 ||hyperbeam.com^$client=直连|S直连
 ||hyperrate.com^$client=直连|S直连
 ||hypothes.is^$client=直连|S直连
+||i-meihua.com^$client=直连|S直连
 ||i-scmp.com^$client=直连|S直连
 ||i.111666.best^$client=直连|S直连
 ||i.lithium.com^$client=直连|S直连
@@ -2162,6 +2179,7 @@
 ||ixquick.com^$client=直连|S直连
 ||iyouport.com^$client=直连|S直连
 ||iyouport.org^$client=直连|S直连
+||j-cast.com^$client=直连|S直连
 ||j.mp^$client=直连|S直连
 ||jable.tv^$client=直连|S直连
 ||jamestown.org^$client=直连|S直连
@@ -2183,6 +2201,7 @@
 ||javlibrary.com^$client=直连|S直连
 ||javmobile.net^$client=直连|S直连
 ||javseen.com^$client=直连|S直连
+||jbpress.ismedia.jp^$client=直连|S直连
 ||jcpenney.com^$client=直连|S直连
 ||jex.com^$client=直连|S直连
 ||jgoodies.com^$client=直连|S直连
@@ -2229,6 +2248,7 @@
 ||kagyuoffice.org.tw^$client=直连|S直连
 ||kakao.com^$client=直连|S直连
 ||kanald.com.tr^$client=直连|S直连
+||kanaloco.jp^$client=直连|S直连
 ||kannewyork.com^$client=直连|S直连
 ||kanshifang.com^$client=直连|S直连
 ||kantie.org^$client=直连|S直连
@@ -2266,6 +2286,7 @@
 ||kkbox.com^$client=直连|S直连
 ||kknews.cc^$client=直连|S直连
 ||knowyourmeme.com^$client=直连|S直连
+||kobe-np.co.jp^$client=直连|S直连
 ||kobo.com^$client=直连|S直连
 ||kobobooks.com^$client=直连|S直连
 ||kompozer.net^$client=直连|S直连
@@ -2285,6 +2306,7 @@
 ||kwcg.ca^$client=直连|S直连
 ||kwongwah.com.my^$client=直连|S直连
 ||kxsw.life^$client=直连|S直连
+||kyoto-np.co.jp^$client=直连|S直连
 ||kzaobao.com^$client=直连|S直连
 ||kzeng.info^$client=直连|S直连
 ||lab.skk.moe^$client=直连|S直连
@@ -2426,6 +2448,7 @@
 ||madthumbs.com^$client=直连|S直连
 ||mahjongsoul.com^$client=直连|S直连
 ||main-ecnpaper-economist.content.pugpig.com^$client=直连|S直连
+||mainichi.jp^$client=直连|S直连
 ||maiplus.com^$client=直连|S直连
 ||makemymood.com^$client=直连|S直连
 ||mandiant.com^$client=直连|S直连
@@ -2687,7 +2710,9 @@
 ||newindianexpress.com^$client=直连|S直连
 ||newmitbbs.com^$client=直连|S直连
 ||news.ebc.net.tw^$client=直连|S直连
+||news.livedoor.com^$client=直连|S直连
 ||news.mt.co.kr^$client=直连|S直连
+||news.ntv.co.jp^$client=直连|S直连
 ||news.seehua.com^$client=直连|S直连
 ||news.tvbs.com.tw^$client=直连|S直连
 ||news.ycombinator.com^$client=直连|S直连
@@ -2695,8 +2720,10 @@
 ||news18.com^$client=直连|S直连
 ||newsancai.com^$client=直连|S直连
 ||newsblur.com^$client=直连|S直连
+||newsdig.tbs.co.jp^$client=直连|S直连
 ||newshub.co.nz^$client=直连|S直连
 ||newsmax.com^$client=直连|S直连
+||newspicks.com^$client=直连|S直连
 ||newstamago.com^$client=直连|S直连
 ||newstapa.org^$client=直连|S直连
 ||newstatesman.com^$client=直连|S直连
@@ -2726,6 +2753,7 @@
 ||nic.gov^$client=直连|S直连
 ||nicoseiga.jp^$client=直连|S直连
 ||nicovideo.jp^$client=直连|S直连
+||nifty.com^$client=直连|S直连
 ||nightswatch.top^$client=直连|S直连
 ||nikke-en.com^$client=直连|S直连
 ||nikke-jp.com^$client=直连|S直连
@@ -2734,6 +2762,7 @@
 ||nikkei.com^$client=直连|S直连
 ||ninjaproxy.ninja^$client=直连|S直连
 ||nirsoft.net^$client=直连|S直连
+||nishinippon.co.jp^$client=直连|S直连
 ||nitter.cc^$client=直连|S直连
 ||nitter.net^$client=直连|S直连
 ||niu.moe^$client=直连|S直连
@@ -2810,6 +2839,7 @@
 ||okayfreedom.com^$client=直连|S直连
 ||okcoin.com^$client=直连|S直连
 ||okex.com^$client=直连|S直连
+||okinawatimes.co.jp^$client=直连|S直连
 ||okk.tw^$client=直连|S直连
 ||oklink.com^$client=直连|S直连
 ||okpool.me^$client=直连|S直连
@@ -2976,6 +3006,7 @@
 ||pinterest.ph^$client=直连|S直连
 ||pinterest.pt^$client=直连|S直连
 ||pinterest.se^$client=直连|S直连
+||pinview.com.tw^$client=直连|S直连
 ||pixeldrain.com^$client=直连|S直连
 ||pixelqi.com^$client=直连|S直连
 ||pixiv.net^$client=直连|S直连
@@ -3045,6 +3076,7 @@
 ||presentation.new^$client=直连|S直连
 ||presentationzen.com^$client=直连|S直连
 ||president.ir^$client=直连|S直连
+||president.jp^$client=直连|S直连
 ||presidentlee.tw^$client=直连|S直连
 ||prestige-av.com^$client=直连|S直连
 ||primevideo.com^$client=直连|S直连
@@ -3380,9 +3412,11 @@
 ||slides.com^$client=直连|S直连
 ||slides.new^$client=直连|S直连
 ||slideshare.net^$client=直连|S直连
+||slownews.com^$client=直连|S直连
 ||slutmoonbeam.com^$client=直连|S直连
 ||sm-miracle.com^$client=直连|S直连
 ||smartdnsproxy.com^$client=直连|S直连
+||smartnews.com^$client=直连|S直连
 ||smh.com.au^$client=直连|S直连
 ||smn.news^$client=直连|S直连
 ||snapseed.com^$client=直连|S直连
@@ -3562,6 +3596,7 @@
 ||taiwanjustice.net^$client=直连|S直连
 ||taiwanncf.org.tw^$client=直连|S直连
 ||taiwannews.com.tw^$client=直连|S直连
+||taiwantimes.com.tw^$client=直连|S直连
 ||taiwantoday.tw^$client=直连|S直连
 ||taiwantt.org.tw^$client=直连|S直连
 ||talkatone.com^$client=直连|S直连
@@ -3576,6 +3611,7 @@
 ||tapatalk.com^$client=直连|S直连
 ||taptap.io^$client=直连|S直连
 ||tardigrade.io^$client=直连|S直连
+||taronews.tw^$client=直连|S直连
 ||tarr.uspto.gov^$client=直连|S直连
 ||taup.net^$client=直连|S直连
 ||taweet.com^$client=直连|S直连
@@ -3617,6 +3653,9 @@
 ||tg-me.com^$client=直连|S直连
 ||tg.dev^$client=直连|S直连
 ||tgstat.com^$client=直连|S直连
+||thaiexaminer.com^$client=直连|S直连
+||thaipbsworld.com^$client=直连|S直连
+||thaipublica.org^$client=直连|S直连
 ||the-sun.com^$client=直连|S直连
 ||theatlantic.com^$client=直连|S直连
 ||theatrum-belli.com^$client=直连|S直连
@@ -3767,6 +3806,7 @@
 ||token.im^$client=直连|S直连
 ||tokenlon.im^$client=直连|S直连
 ||tokenplus.app^$client=直连|S直连
+||tokyo-np.co.jp^$client=直连|S直连
 ||tokyo-porn-tube.com^$client=直连|S直连
 ||tokyocn.com^$client=直连|S直连
 ||tomp3.cc^$client=直连|S直连
@@ -3907,6 +3947,7 @@
 ||twtkr.com^$client=直连|S直连
 ||twttr.com^$client=直连|S直连
 ||tx.me^$client=直连|S直连
+||txbiz.tv-tokyo.co.jp^$client=直连|S直连
 ||tybio.com.tw^$client=直连|S直连
 ||tycool.com^$client=直连|S直连
 ||typepad.com^$client=直连|S直连
@@ -4153,6 +4194,7 @@
 ||weijingsheng.org^$client=直连|S直连
 ||weiming.info^$client=直连|S直连
 ||weisuo.ws^$client=直连|S直连
+||welib.gl^$client=直连|S直连
 ||welt.de^$client=直连|S直连
 ||wemigrate.org^$client=直连|S直连
 ||wengewang.org^$client=直连|S直连
@@ -4291,6 +4333,7 @@
 ||www.websnapr.com^$client=直连|S直连
 ||www.xicons.org^$client=直连|S直连
 ||www.zensur.freerk.com^$client=直连|S直连
+||www3.nhk.or.jp^$client=直连|S直连
 ||wxw.cat^$client=直连|S直连
 ||wxw.moe^$client=直连|S直连
 ||x-art.com^$client=直连|S直连
@@ -4397,6 +4440,7 @@
 ||yobit.net^$client=直连|S直连
 ||yobt.tv^$client=直连|S直连
 ||yogichen.org^$client=直连|S直连
+||yomiuri.co.jp^$client=直连|S直连
 ||you-get.org^$client=直连|S直连
 ||you.com^$client=直连|S直连
 ||youjizz.com^$client=直连|S直连
